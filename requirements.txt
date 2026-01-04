@@ -1,0 +1,10 @@
+numpy<2
+pandas
+matplotlib
+scikit-learn==1.2.2
+joblib
+torch
+pytorch-lightning
+sentence-transformers
+ipykernel
+
